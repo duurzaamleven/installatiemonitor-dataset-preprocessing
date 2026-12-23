@@ -11,7 +11,7 @@ De dataset is geen open data; de voorwaarden, en hoe je hem zelf verkrijgt, staa
 [`GEBRUIKSVOORWAARDEN.md`](../GEBRUIKSVOORWAARDEN.md).
 
 Alle kolomnamen volgen de conventie
-[`physiquant__unit`](https://github.com/energietransitie/physiquant__unit): eenheid na de dubbele
+[`physiquant__unit`](https://github.com/henriterhofte/physiquant__unit): eenheid na de dubbele
 underscore. Daarnaast gebruikt deze repo `__bool` voor een ja/nee-vlag, `__cat` voor een categorie
 en `__str` voor vrije tekst ([Ontwerp] §3 principe 2, §12.2; `dtypes.py`).
 

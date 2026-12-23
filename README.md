@@ -45,7 +45,7 @@ wordt nooit overschreven.
 
 Het volledige ontwerp, de geverifieerde bevindingen in de brondata en de openstaande vragen staan
 in [`ontwerp-preprocessing.md`](ontwerp-preprocessing.md). Kolomnamen volgen de
-[`physiquant__unit`](https://github.com/energietransitie/physiquant__unit)-conventie, zodat de
+[`physiquant__unit`](https://github.com/henriterhofte/physiquant__unit)-conventie, zodat de
 uitvoer zonder vertaallaag te joinen is met de NeedForHeat-datasets van de onderzoeksgroep
 Energietransitie.
 
@@ -305,7 +305,7 @@ De aanpak is geïnspireerd op:
   `filter_id_prop_with_std_zero`- en `filter_static_outliers`-aanpak in `quality.py`, van de
   `property_filter`-aanbeveling in het kwaliteitsrapport, en van `RHC_gas_quality.ipynb` als
   vertrekpunt voor `gaskwaliteit.py`
-- [physiquant__unit](https://github.com/energietransitie/physiquant__unit), door
+- [physiquant__unit](https://github.com/henriterhofte/physiquant__unit), door
   [@henriterhofte](https://github.com/henriterhofte) en bijdragers; de naamgevingsconventie voor
   alle kolomnamen in dit project
 - [dsmr-info](https://github.com/energietransitie/dsmr-info), door

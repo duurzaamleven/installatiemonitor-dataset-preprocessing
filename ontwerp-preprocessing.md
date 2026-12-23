@@ -228,7 +228,7 @@ automatisch toestaat.
    energie/duur, e.d.). H/C/τ, COP-modellen, vakantiedetectie horen hier nog **niet** in; dat is een
    analysevraag, geen preprocessingvraag (zie §8).
 2. **`physiquant__unit`-naamgeving** (`e_woning__W`, `H_transmissie__W_K_1`, zie
-   [physiquant__unit](https://github.com/energietransitie/physiquant__unit)). Dat is geen
+   [physiquant__unit](https://github.com/henriterhofte/physiquant__unit)). Dat is geen
    esthetische keuze: het maakt de output van deze repo **direct joinbaar** met aansluitende
    analyseprojecten die dezelfde conventie volgen, zonder vertaallaag.
 3. **Elke afgeleide kolom herleidbaar** (provenance): welke ruwe kolom(men), welke conversie, welke
